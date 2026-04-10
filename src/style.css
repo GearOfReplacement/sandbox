@@ -1,0 +1,70 @@
+/* Global Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    
+    box-sizing: border-box;
+    border-radius: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e4d5d5;
+    color: #383333;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    min-height: 100vh;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#app {
+    min-width: 100%;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    
+    background-color: #a86c6c;
+}
+
+
+
+/* Navbar Styles */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    min-width: 100%;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: #8b5c5c;
+    color: #fff;
+}
+
+.navbar-list {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.navbar-list li {
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.navbar-list li:hover {
+    color: #d1b0b0;
+}
+
